@@ -83,6 +83,8 @@ Debian/Ubuntu/Mint:    `$ sudo apt-get install build-essential libxmu-dev libxi-
 
 RedHat/CentOS/Fedora:  `$ sudo yum install libXmu-devel libXi-devel libGL-devel`
 
+SLES/openSUSE:         `$ sudo zypper install gcc gcc-c++ make libXmu-devel libXi-devel Mesa-libGL-devel`
+
 FreeBSD: `# pkg install xorg lang/gcc git cmake gmake bash python perl5`
 
 ##### Build
@@ -99,7 +101,10 @@ _Note: you may need to call `make` in the  **auto** folder first_
 
 ##### Linux EGL
 
+	# Debian/Ubuntu
 	$ sudo apt install libegl1-mesa-dev
+	# SLES/openSUSE
+	$ sudo zypper install Mesa-libEGL-devel
 	$ make SYSTEM=linux-egl
 
 ##### Linux OSMesa
@@ -126,6 +131,8 @@ Pull requests are welcome.
 Debian/Ubuntu/Mint:   `$ sudo apt-get install build-essential libxmu-dev libxi-dev libgl-dev cmake git`
 
 RedHat/CentOS/Fedora: `$ sudo yum install libXmu-devel libXi-devel libGL-devel cmake git`
+
+SLES/openSUSE:        `$ sudo zypper install gcc gcc-c++ make libXmu-devel libXi-devel Mesa-libGL-devel cmake git`
 
 ##### Build
 
